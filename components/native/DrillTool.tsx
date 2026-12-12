@@ -46,6 +46,7 @@ export function DrillTool({ strings }: { strings: UiStrings }) {
   const [answers, setAnswers] = useState<{ id: string; correct: boolean }[]>([]);
   const [summary, setSummary] = useState(false);
   const summaryRef = useRef<HTMLDivElement | null>(null);
+  const optionsRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     if (!summary) return;
@@ -113,6 +114,12 @@ export function DrillTool({ strings }: { strings: UiStrings }) {
     setFirstPick(null);
   };
 
+  // Before a pick the primary button is not ready: pressing it points at the first empty control
+  // (the design's empty state) instead of advancing the round.
+  const pointAtFirstOption = () => {
+    optionsRef.current?.querySelector<HTMLButtonElement>("[data-option]")?.focus();
+  };
+
   const finished = answers.length;
   const right = answers.filter((item) => item.correct).length;
   const wrongQuestions = useMemo(
@@ -160,7 +167,7 @@ export function DrillTool({ strings }: { strings: UiStrings }) {
               {question.topic}
             </p>
             <h2 className="q-stem">{question.stem}</h2>
-            <div className="q-options">
+            <div className="q-options" ref={optionsRef}>
               {question.options.map((option, optionIndex) => (
                 <button
                   key={option.id}
@@ -195,13 +202,21 @@ export function DrillTool({ strings }: { strings: UiStrings }) {
                     <p className="q-explain-label">{strings.explanation}</p>
                     <p>{question.explain}</p>
                   </div>
-                  <button type="button" className="ss-primary q-next" onClick={next}>
-                    {index + 1 >= round.length ? strings.finishRound : strings.nextQuestion}
-                  </button>
                 </>
               ) : (
                 <p className="q-hint">{strings.chooseHint}</p>
               )}
+              <button
+                type="button"
+                className="ss-primary q-next"
+                onClick={answered ? next : pointAtFirstOption}
+              >
+                {answered
+                  ? index + 1 >= round.length
+                    ? strings.finishRound
+                    : strings.nextQuestion
+                  : strings.chooseFirst}
+              </button>
             </div>
           </div>
         ) : null}
@@ -258,7 +273,7 @@ export function DrillTool({ strings }: { strings: UiStrings }) {
                   <button
                     type="button"
                     className="chapter-row"
-                    aria-current={chapter.id === chapterId ? "true" : undefined}
+                    aria-pressed={chapter.id === chapterId ? "true" : "false"}
                     onClick={() => onChapter(chapter.id)}
                   >
                     <span className="chapter-name">{chapter.short}</span>

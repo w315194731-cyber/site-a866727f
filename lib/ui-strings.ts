@@ -46,6 +46,7 @@ export type UiStrings = {
   lockedChapter: string;
   progressLabel: string;
   chooseHint: string;
+  chooseFirst: string;
   regradeNote: string;
   answerLetter: string;
 
@@ -117,7 +118,6 @@ export type UiStrings = {
   salesUnavailableNote: string;
   compareLabel: string;
   checkoutLabel: string;
-  comingSoon: string;
 };
 
 const ZH: UiStrings = {
@@ -166,6 +166,7 @@ const ZH: UiStrings = {
   lockedChapter: "会员章节",
   progressLabel: "本章进度",
   chooseHint: "选中选项立即批改并展开解析",
+  chooseFirst: "先选一个选项",
   regradeNote: "本题按第一次选择计分，这里显示当前选项的对错",
   answerLetter: "选项",
 
@@ -238,7 +239,6 @@ const ZH: UiStrings = {
   salesUnavailableNote: "付款通道还没接通，现在还不能在线购买；想先了解开通时间，可以给我们留言。",
   compareLabel: "方案对比",
   checkoutLabel: "前往结账",
-  comingSoon: "Coming soon · 即将开放",
 };
 
 const TABLES: Record<string, UiStrings> = { "zh-CN": ZH, zh: ZH };

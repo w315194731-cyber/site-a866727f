@@ -88,15 +88,13 @@ export function PricingPage() {
                       ))}
                     </ul>
                   ) : null}
-                  <div className="plan-action">
-                    {tier.checkout ? (
-                      <p className="plan-coming">{t.comingSoon}</p>
-                    ) : (
+                  {tier.checkout ? null : (
+                    <div className="plan-action">
                       <Link className="plan-free-cta" href="/#drill-tool">
                         {t.freeCta}
                       </Link>
-                    )}
-                  </div>
+                    </div>
+                  )}
                 </article>
               );
             })}
