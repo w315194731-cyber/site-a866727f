@@ -1,0 +1,24 @@
+{
+  "available": [
+    "/images/mock-timed-paper.png",
+    "/images/vision-manifest.json",
+    "/images/entities/ch-gdp.svg",
+    "/images/entities/ch-inflation.svg",
+    "/images/entities/ch-adas.svg",
+    "/images/entities/ch-money.svg",
+    "/images/entities/ch-fiscal.svg",
+    "/images/entities/ch-growth.svg",
+    "/images/entities/ch-open.svg",
+    "/images/entities/chapters.svg",
+    "/images/entities/mock-papers.svg",
+    "/images/entities/exports.svg",
+    "/images/entities/exam-items.svg",
+    "/images/entities/term.svg",
+    "/images/entities/refund-membership-intro.svg",
+    "/images/entities/refund-membership-renewal.svg",
+    "/images/entities/refund-membership-yearly.svg",
+    "/images/entities/refund-pack.svg",
+    "/images/entities/refund-free.svg"
+  ],
+  "missing": []
+}

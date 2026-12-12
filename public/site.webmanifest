@@ -1,0 +1,16 @@
+{
+  "name": "宏观经济学题库",
+  "short_name": "宏观经济学题库",
+  "description": "四选一宏观经济学选择题，选中即判对错并展开解析，一章答完显示正确率、错题清单和薄弱考点，记录保存在本机，不用下载、不用注册。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f1f3ee",
+  "theme_color": "#f1f3ee",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
