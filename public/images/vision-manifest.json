@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-12T13:06:37.875Z",
+  "assets": {
+    "/images/mock-timed-paper.png": {
+      "path": "/images/mock-timed-paper.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A person in a white cable-knit sweater uses an orange pencil to fill an answer sheet; another numbered exam paper rests on the white table.",
+      "subjectTags": [
+        "answer-sheet",
+        "pencil",
+        "exam",
+        "handwriting",
+        "desk",
+        "person"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-12T13:06:37.875Z",
+      "sourceEtag": "1c5dd52f45a98c57e2d6c4ca1ca6fee3"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-12T13:06:37.875Z"
+  }
+}
