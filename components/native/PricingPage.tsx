@@ -11,6 +11,7 @@ import {
 } from "@/components/native/SectionParts";
 import { TIERS } from "@/lib/pricing";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { siteConfig } from "@/lib/site-config";
 
 type Section = {
   id: string;
@@ -46,7 +47,7 @@ export function PricingPage() {
 
   return (
     <>
-      <SiteHeader currentPath="/pricing/" />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <div className="wrap page-body">
           <header className="doc-head">
@@ -123,7 +124,7 @@ export function PricingPage() {
           ))}
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

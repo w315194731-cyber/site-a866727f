@@ -11,6 +11,7 @@ import {
   type TableSpec,
 } from "@/components/native/SectionParts";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { siteConfig } from "@/lib/site-config";
 
 type Section = {
   id: string;
@@ -32,7 +33,7 @@ export function RefundPage() {
 
   return (
     <>
-      <SiteHeader currentPath="/refund/" />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <div className="wrap">
           <header className="doc-head">
@@ -67,7 +68,7 @@ export function RefundPage() {
           </section>
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

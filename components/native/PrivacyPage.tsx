@@ -2,6 +2,7 @@ import privacyCopy from "@/content/privacy.json";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { InlineText, Items, type Item } from "@/components/native/SectionParts";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { siteConfig } from "@/lib/site-config";
 
 type Section = { id: string; title: string; body?: string; items?: Item[] };
 
@@ -16,7 +17,7 @@ export function PrivacyPage() {
 
   return (
     <>
-      <SiteHeader currentPath="/privacy/" />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <div className="wrap">
           <header className="doc-head">
@@ -54,7 +55,7 @@ export function PrivacyPage() {
           </div>
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

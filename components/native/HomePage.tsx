@@ -13,6 +13,7 @@ import {
   type TableSpec,
 } from "@/components/native/SectionParts";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { siteConfig } from "@/lib/site-config";
 
 type Figure = { src: string; alt: string; caption?: string };
 type FaqEntry = { question?: string; answer?: string; title?: string; body?: string };
@@ -70,7 +71,7 @@ export function HomePage() {
 
   return (
     <>
-      <SiteHeader currentPath="/" />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <section className="board-hero" id="practice" aria-labelledby="home-title">
           <div className="wrap">
@@ -117,7 +118,7 @@ export function HomePage() {
           </section>
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

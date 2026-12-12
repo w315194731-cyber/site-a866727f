@@ -3,6 +3,7 @@ import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { ContactForm } from "@/components/native/ContactForm";
 import { InlineText, Items, type Item } from "@/components/native/SectionParts";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { siteConfig } from "@/lib/site-config";
 
 type Section = { id: string; title: string; body?: string; items?: Item[] };
 
@@ -21,7 +22,7 @@ export function ContactPage() {
 
   return (
     <>
-      <SiteHeader currentPath="/contact/" />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <div className="wrap page-body">
           <header className="doc-head">
@@ -73,7 +74,7 @@ export function ContactPage() {
           ))}
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }
