@@ -9,6 +9,7 @@ import {
   type BankQuestion,
 } from "@/lib/question-bank";
 import { fmt, type UiStrings } from "@/lib/ui-strings";
+import { track } from "@/lib/shipsite-events";
 
 const LETTERS = ["A", "B", "C", "D"] as const;
 const STORE_KEY = "macro-bank:mock:v1";
@@ -86,6 +87,19 @@ export function MockTool({ strings }: { strings: UiStrings }) {
   const finish = useCallback(
     (finalAnswers: Answer[], timeout: boolean) => {
       stopTicker();
+      const pickOf = (id: string) => finalAnswers.find((item) => item.id === id)?.pick ?? null;
+      const missed = new Set(
+        paper.filter((question) => pickOf(question.id) !== question.answer).map((question) => question.chapter),
+      );
+      const correctCount = paper.filter((question) => pickOf(question.id) === question.answer).length;
+      // The paper is over: the score and its topic breakdown are on screen (never reported on load).
+      track("mock_complete", {
+        item_count: paper.length,
+        correct_count: correctCount,
+        missed_topic_count: missed.size,
+        score: paper.length ? Math.round((correctCount / paper.length) * 100) : 0,
+        timed_out: timeout,
+      });
       setTimedOut(timeout);
       setStage("done");
       setAnswers(finalAnswers);
@@ -99,7 +113,7 @@ export function MockTool({ strings }: { strings: UiStrings }) {
         /* the score is still on screen */
       }
     },
-    [stopTicker],
+    [paper, stopTicker],
   );
 
   const start = () => {
@@ -112,6 +126,11 @@ export function MockTool({ strings }: { strings: UiStrings }) {
     setTimedOut(false);
     setLeft(RUN_SECONDS);
     setStage("running");
+    // The timed paper starts now, with the visitor's own click.
+    track("mock_start", {
+      item_count: nextPaper.length,
+      topic_count: new Set(nextPaper.map((item) => item.chapter)).size,
+    });
     stopTicker();
     ticker.current = setInterval(() => {
       setLeft((value) => (value <= 1 ? 0 : value - 1));

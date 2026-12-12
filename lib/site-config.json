@@ -6,718 +6,339 @@
   "language": "zh",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "宏观经济学题库：在线刷题，选中即批改",
-    "description": "宏观经济学题库在线刷题：四选一题目选中即标出正确答案并展开中文解析，一章答完给正确率、错题清单和薄弱考点。免费刷题，另有20题限时模拟考试。",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "首页",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "731e0bd02ff12ff58399e298527fa59753fd2160ebbb8b0a2eccf5babf4e0915",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:28289a636151099f4e356b546be2f6383912e4010265594c2b21c1a41dd24e9e",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/mock/",
-    "contentKey": "mock",
-    "title": "宏观经济学考试：20题限时模拟卷，做完出分",
-    "description": "宏观经济学考试模拟：20 道单选题限时作答，倒计时结束自动交卷，立即给出得分、各考点错题数和错题清单，成绩单可导出为文本文件。",
-    "index": true,
-    "canonical": "/mock/",
-    "navLabel": "模拟考试",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/mock/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ec9b8b1b4d41ef857865180d0052e171a2b55ad90142cac485bb61e41c2af812",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:80d45b50c2db4f642b877aad6ae3026258df890b817648b6cc64b22bda6c7399",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "联系宏观经济学题库：题目报错与功能反馈",
-    "description": "题目答案有疑问、解析要补充、想加某个章节或考点，都在这里写给我们。用页面上的表单说明情况，一般两个工作日内回复。",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "联系我们",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "90709858ba1b6be0619e48331ad5280c91952d197e5f10188161d9b8fa6896f3",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:a92b7ca1ff094acbd33802c7c8236f26d98be7cb201093c6b250918b1fbf3bba",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "宏观经济学题库隐私说明：作答记录存在你本机",
-    "description": "你的作答记录只存在自己的浏览器里，刷题不用注册。这份说明讲清刷题、模拟考试、购买和留言各自会收集什么、保存多久、怎么删除。",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "隐私说明",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ecf9599b6dc09799f8b7c169bf4279b423535d5ac052990db5f47977c1c84214",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:84b2aa833e114a67266b896153ed16f750f88ac6ca9a40163619ee895c733156",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "宏观经济学题库使用条款：免费刷题与付费规则",
-    "description": "免费刷题一直开着：选择题、选中即批改、错题本都不收费。条款写好免费与付费的边界、续订与退款、题目怎么用，以及本站与高校和考试机构无关。",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "使用条款",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "156a9dc2f9db60f4cf25ab807593fc997ed5b31a7d495dbecf8121cd8c3ecbba",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:5c79364f2c17b0338b76ec3d316cd0e1dab7bfb1900d0257422e6485948c61a1",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "宏观经济学题库会员：强化会员与真题冲刺包价格",
-    "description": "强化会员每月 $2.35，首月 $0.14；真题冲刺包一次付 $5.42。免费版照样刷题，付费方案只为加量：解锁更多章节、每天更多模拟卷、每月更多成绩单导出。",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "宏观经济学题库会员：强化会员与真题冲刺包价格",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "b9c2d07af46048cdcbe3bb536615c62302aa4452b35f87c337f08e9f60669445",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:caae5527332d2fba14f32b0b479d4300cb3ba4188c4d55cdcd1670a9870de1b1",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie 与本地存储说明 — 宏观经济学题库",
-    "description": "宏观经济学题库的 Cookie 与本地存储说明：哪些数据只存在你自己的浏览器里，登录与支付时会写入哪些 Cookie，以及怎样清除。",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie 与本地存储说明 — 宏观经济学题库",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "4d99cbb4c567e1dc9e175527ab2ff574a732c83364027461ab631164c07656d4",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:bc40dccc73273da105917c6448b9fd710fb946d1447c539c3eb324684bdaa0e7",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "退款政策 — 强化会员与真题冲刺包",
-    "description": "宏观经济学题库的退款政策：强化会员与真题冲刺包的退款条件、申请方式、到账时间，以及取消订阅后权益还剩多久。",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "退款政策 — 强化会员与真题冲刺包",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "2011d6997fe83922c89431f7b375126a975b6ba846b607a1725e034636ab5ffd",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:5574d9c8e763c8e097a127e893ebcaae8e78ac893ab92eff1bd30d1b0de35b62",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-12"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "宏观经济学题库：在线刷题，选中即批改",
+      "description": "宏观经济学题库在线刷题：四选一题目选中即标出正确答案并展开中文解析，一章答完给正确率、错题清单和薄弱考点。免费刷题，另有20题限时模拟考试。",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "首页",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "731e0bd02ff12ff58399e298527fa59753fd2160ebbb8b0a2eccf5babf4e0915",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:28289a636151099f4e356b546be2f6383912e4010265594c2b21c1a41dd24e9e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/mock/",
+      "contentKey": "mock",
+      "title": "宏观经济学考试：20题限时模拟卷，做完出分",
+      "description": "宏观经济学考试模拟：20 道单选题限时作答，倒计时结束自动交卷，立即给出得分、各考点错题数和错题清单，成绩单可导出为文本文件。",
+      "index": true,
+      "canonical": "/mock/",
+      "navLabel": "模拟考试",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/mock/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ec9b8b1b4d41ef857865180d0052e171a2b55ad90142cac485bb61e41c2af812",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:80d45b50c2db4f642b877aad6ae3026258df890b817648b6cc64b22bda6c7399",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "联系宏观经济学题库：题目报错与功能反馈",
+      "description": "题目答案有疑问、解析要补充、想加某个章节或考点，都在这里写给我们。用页面上的表单说明情况，一般两个工作日内回复。",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "联系我们",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "90709858ba1b6be0619e48331ad5280c91952d197e5f10188161d9b8fa6896f3",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:a92b7ca1ff094acbd33802c7c8236f26d98be7cb201093c6b250918b1fbf3bba",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "宏观经济学题库隐私说明：作答记录存在你本机",
+      "description": "你的作答记录只存在自己的浏览器里，刷题不用注册。这份说明讲清刷题、模拟考试、购买和留言各自会收集什么、保存多久、怎么删除。",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "隐私说明",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ecf9599b6dc09799f8b7c169bf4279b423535d5ac052990db5f47977c1c84214",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:84b2aa833e114a67266b896153ed16f750f88ac6ca9a40163619ee895c733156",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "宏观经济学题库使用条款：免费刷题与付费规则",
+      "description": "免费刷题一直开着：选择题、选中即批改、错题本都不收费。条款写好免费与付费的边界、续订与退款、题目怎么用，以及本站与高校和考试机构无关。",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "使用条款",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "156a9dc2f9db60f4cf25ab807593fc997ed5b31a7d495dbecf8121cd8c3ecbba",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5c79364f2c17b0338b76ec3d316cd0e1dab7bfb1900d0257422e6485948c61a1",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "宏观经济学题库会员：强化会员与真题冲刺包价格",
+      "description": "强化会员每月 $2.35，首月 $0.14；真题冲刺包一次付 $5.42。免费版照样刷题，付费方案只为加量：解锁更多章节、每天更多模拟卷、每月更多成绩单导出。",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "宏观经济学题库会员：强化会员与真题冲刺包价格",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "b9c2d07af46048cdcbe3bb536615c62302aa4452b35f87c337f08e9f60669445",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:caae5527332d2fba14f32b0b479d4300cb3ba4188c4d55cdcd1670a9870de1b1",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie 与本地存储说明 — 宏观经济学题库",
+      "description": "宏观经济学题库的 Cookie 与本地存储说明：哪些数据只存在你自己的浏览器里，登录与支付时会写入哪些 Cookie，以及怎样清除。",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie 与本地存储说明 — 宏观经济学题库",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "4d99cbb4c567e1dc9e175527ab2ff574a732c83364027461ab631164c07656d4",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:bc40dccc73273da105917c6448b9fd710fb946d1447c539c3eb324684bdaa0e7",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "退款政策 — 强化会员与真题冲刺包",
+      "description": "宏观经济学题库的退款政策：强化会员与真题冲刺包的退款条件、申请方式、到账时间，以及取消订阅后权益还剩多久。",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "退款政策 — 强化会员与真题冲刺包",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2011d6997fe83922c89431f7b375126a975b6ba846b607a1725e034636ab5ffd",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5574d9c8e763c8e097a127e893ebcaae8e78ac893ab92eff1bd30d1b0de35b62",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    }
+  ],
   "nav": [
-  {
-    "label": "首页",
-    "href": "/"
-  },
-  {
-    "label": "价格",
-    "href": "/pricing/"
-  },
-  {
-    "label": "模拟考试",
-    "href": "/mock/"
-  }
-],
+    {
+      "label": "首页",
+      "href": "/"
+    },
+    {
+      "label": "价格",
+      "href": "/pricing/"
+    },
+    {
+      "label": "模拟考试",
+      "href": "/mock/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#f1f3ee",
-  "surface": "#ffffff",
-  "text": "#16211c",
-  "accent": "#0e5a46",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "Board field → one answer card that is the whole tool → a sin",
-  "navigationModel": "A one-row header: brand left, three grouped links (首页 · 模拟考试",
-  "heroComposition": "Board-green field, one chalk-white h1 line, then the answer",
-  "radiusFamily": "14px on the answer card and the board band's inner panels, 1",
-  "buttonGeometry": "One filled primary, 48px tall, 10px radius, accent fill with",
-  "surfaceTreatment": "Fills, never outlines: a card is one tone step from the grou",
-  "backgroundTexture": "None. The board field is flat board green and the ground is",
-  "dataDisplay": "Tabular figures in the text face at the small step; the chap",
-  "iconLanguage": "No drawn icons anywhere. The only graphics are the option le",
-  "sectionSequence": [
-    "hero-tool",
-    "how-the-drill-runs",
-    "a-worked-item",
-    "chapter-table",
-    "what-happens-after-a-tap",
-    "what-this-bank-does-not-do",
-    "faq",
-    "one-link-back-to-the-card",
-    "footer"
-  ],
-  "density": "compact",
-  "motion": "subtle",
-  "motionMotifs": [
-    "落笔：the chosen bubble fills and the correct one takes its 2px",
-    "解析展开：the explanation panel unfolds from under the item with",
-    "进度格：each completed tick fills as its item is judged, and the"
-  ],
-  "typeScale": 1.45,
-  "headingWeight": 500,
-  "headingCase": "none",
-  "contentMeasure": 48,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#f1f3ee",
     "surface": "#ffffff",
     "text": "#16211c",
     "accent": "#0e5a46",
-    "secondary": "#b0231f",
-    "gradient": {
-      "angle": 195,
-      "from": "#d6e1da",
-      "to": "#adc5bc"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "Board field → one answer card that is the whole tool → a sin",
+    "navigationModel": "A one-row header: brand left, three grouped links (首页 · 模拟考试",
+    "heroComposition": "Board-green field, one chalk-white h1 line, then the answer",
+    "radiusFamily": "14px on the answer card and the board band's inner panels, 1",
+    "buttonGeometry": "One filled primary, 48px tall, 10px radius, accent fill with",
+    "surfaceTreatment": "Fills, never outlines: a card is one tone step from the grou",
+    "backgroundTexture": "None. The board field is flat board green and the ground is",
+    "dataDisplay": "Tabular figures in the text face at the small step; the chap",
+    "iconLanguage": "No drawn icons anywhere. The only graphics are the option le",
+    "sectionSequence": [
+      "hero-tool",
+      "how-the-drill-runs",
+      "a-worked-item",
+      "chapter-table",
+      "what-happens-after-a-tap",
+      "what-this-bank-does-not-do",
+      "faq",
+      "one-link-back-to-the-card",
+      "footer"
+    ],
+    "density": "compact",
+    "motion": "subtle",
+    "motionMotifs": [
+      "落笔：the chosen bubble fills and the correct one takes its 2px",
+      "解析展开：the explanation panel unfolds from under the item with",
+      "进度格：each completed tick fills as its item is judged, and the"
+    ],
+    "typeScale": 1.45,
+    "headingWeight": 500,
+    "headingCase": "none",
+    "contentMeasure": 48,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#f1f3ee",
+      "surface": "#ffffff",
+      "text": "#16211c",
+      "accent": "#0e5a46",
+      "secondary": "#b0231f",
+      "gradient": {
+        "angle": 195,
+        "from": "#d6e1da",
+        "to": "#adc5bc"
+      },
+      "font": "'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif",
+      "headingFont": "'ZCOOL QingKe HuangYou','Noto Sans SC','PingFang SC',sans-serif"
     },
-    "font": "'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif",
-    "headingFont": "'ZCOOL QingKe HuangYou','Noto Sans SC','PingFang SC',sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "品牌绿 #0E5A46 整幅板面，粉笔白的一行标题，试卷白的答题卡坐在板面上，卡内左边是题干与四条气泡选项、右边是五格进",
-    "cards": "flat paper tiles one tone step from the ground, 10px radius,",
-    "table": "one caption line above, a tinted header row, tabular figures",
-    "faq": "questions as buttons that open to answer text, separated by"
-  },
-  "aestheticDirection": "墨绿板面 · 试卷白卡 · 红笔批改 — board-green field, paper-white card, re",
-  "customDialect": {
-    "space": {
-      "related": 0.9,
-      "group": 1,
-      "section": 1.15
+    "variantDefaults": {
+      "hero": "品牌绿 #0E5A46 整幅板面，粉笔白的一行标题，试卷白的答题卡坐在板面上，卡内左边是题干与四条气泡选项、右边是五格进",
+      "cards": "flat paper tiles one tone step from the ground, 10px radius,",
+      "table": "one caption line above, a tinted header row, tabular figures",
+      "faq": "questions as buttons that open to answer text, separated by"
     },
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 1,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "选中那一刻，判卷就结束了。",
-    "lede": "四选一的选择题一道一道出，选中即批改并展开解析；一章答完看正确率、错题与薄弱考点。"
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "variant": "board-green header over a board-green hero band, then paper-",
-    "children": [
-      {
-        "type": "nav",
-        "variant": "one row: square bubble mark and wordmark left, 首页·模拟考试·价格 gr"
+    "aestheticDirection": "墨绿板面 · 试卷白卡 · 红笔批改 — board-green field, paper-white card, re",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.15
       },
-      {
-        "type": "hero",
-        "variant": "chalk-white h1 in the display face, one line, on the board-g",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "one paper-white answer card on the board-green field: item a",
-        "capability": "chapter-drill"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "three numbered steps at reading size, closing with one quiet",
-                "source": "drill"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "the answer-sheet photograph at the column's width in the pap",
-                "source": "drill"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "cards",
-        "variant": "two tiles: the item, and the answer with its explanation on",
-        "source": "answer"
-      },
-      {
-        "type": "table",
-        "variant": "three columns under one caption; chapter names in the displa",
-        "source": "chapters",
-        "mobilePresentation": "cards"
-      },
-      {
-        "type": "steps",
-        "variant": "three plain rows, no icons, headings at the small heading st",
-        "source": "how-it-works"
-      },
-      {
-        "type": "cards",
-        "variant": "four plain tiles on the ground, no borders, no icons",
-        "source": "limits"
-      },
-      {
-        "type": "faq",
-        "variant": "questions that open to answers, hairline-free, separated by",
-        "source": "faq"
-      },
-      {
-        "type": "actions",
-        "variant": "one quiet underlined link back to the card on this page (#dr",
-        "label": "再答一题"
-      },
-      {
-        "type": "footer",
-        "variant": "three link groups on the board-green ground with the indepen"
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 1,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/mock/": {
-    "root": {
-      "type": "shell",
-      "variant": "same shell and same card anatomy as the home",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "chalk-white h1 naming the paper, one line on the board-green",
-          "emphasis": "lead"
-        },
-        {
-          "type": "tool",
-          "variant": "the same paper-white answer card, with the countdown and 交卷",
-          "capability": "mock-paper"
-        },
-        {
-          "type": "cards",
-          "variant": "four plain tiles: how the 20 items are allotted, four option",
-          "source": "mock"
-        },
-        {
-          "type": "steps",
-          "variant": "three rows in the order the visitor meets them",
-          "source": "answer"
-        },
-        {
-          "type": "cards",
-          "variant": "six short rules on the ground, no icons, the destructive one",
-          "source": "rules"
-        },
-        {
-          "type": "table",
-          "variant": "three columns and a caption, followed by the four result ite",
-          "source": "result",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "faq",
-          "variant": "questions that open to answers, six of them, no section abov",
-          "source": "faq"
-        },
-        {
-          "type": "actions",
-          "variant": "one quiet underlined link back to the paper card (#mock-tool",
-          "label": "再考一套"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "选中那一刻，判卷就结束了。",
+      "lede": "四选一的选择题一道一道出，选中即批改并展开解析；一章答完看正确率、错题与薄弱考点。"
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "h1 at page level, not a marketing hero; the plans begin imme",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "four plan cards side by side; a monthly/annual switch above",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "variant": "one comparison table under the cards, 对比项 rows, the paid col",
-          "source": "compare",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "prose",
-          "variant": "one short line about settlement and cancelling, under the ta",
-          "source": "trust"
-        },
-        {
-          "type": "faq",
-          "variant": "the billing and refund questions, collapsed, no price repeat"
-        },
-        {
-          "type": "actions",
-          "variant": "one quiet link back to the drill",
-          "label": "回到第一题"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "h1 naming the page, with the working message form and its st",
-          "emphasis": "lead"
-        },
-        {
-          "type": "actions",
-          "variant": "the page's own message form (data-shipsite-contact) sits her",
-          "label": "填写表单联系我们"
-        },
-        {
-          "type": "cards",
-          "variant": "two tiles: what to send about a wrong item",
-          "source": "wrong-answer"
-        },
-        {
-          "type": "cards",
-          "variant": "two tiles: what to send about a missing chapter or 考点",
-          "source": "missing-topic"
-        },
-        {
-          "type": "steps",
-          "variant": "four rows: which page, what you did, what you expected, and",
-          "source": "how-to-write"
-        },
-        {
-          "type": "prose",
-          "variant": "one short paragraph and one item, set quiet",
-          "source": "not-here"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "plain h1, no tool",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "two items at reading measure",
-          "source": "on-device"
-        },
-        {
-          "type": "cards",
-          "variant": "three items",
-          "source": "server-data"
-        },
-        {
-          "type": "steps",
-          "variant": "three rows with the deletion route linked",
-          "source": "retention"
-        },
-        {
-          "type": "cards",
-          "variant": "two items",
-          "source": "third-parties"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "plain h1",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "two items",
-          "source": "free-and-paid"
-        },
-        {
-          "type": "steps",
-          "variant": "four rows: refund window, wrong item, failed charge, price c",
-          "source": "billing"
-        },
-        {
-          "type": "prose",
-          "variant": "one paragraph at reading measure",
-          "source": "fair-use"
-        },
-        {
-          "type": "cards",
-          "variant": "two items plus the independence statement above them",
-          "source": "independence"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "plain h1",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "three items",
-          "source": "on-device"
-        },
-        {
-          "type": "cards",
-          "variant": "three items",
-          "source": "cookies"
-        },
-        {
-          "type": "steps",
-          "variant": "three rows",
-          "source": "manage"
-        },
-        {
-          "type": "prose",
-          "variant": "one paragraph linking the privacy and terms pages",
-          "source": "questions"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "plain h1 and the two links from the copy",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "three items, one per billing shape",
-          "source": "subscription"
-        },
-        {
-          "type": "table",
-          "variant": "one table of refund conditions, then the pack paragraph",
-          "source": "pack",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "steps",
-          "variant": "three numbered steps: order, reason, arrival",
-          "source": "how"
-        },
-        {
-          "type": "cards",
-          "variant": "three items on cancelling and what stays",
-          "source": "cancel"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "variant": "board-green header over a board-green hero band, then paper-",
@@ -800,628 +421,1029 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/mock/": {
+      "root": {
+        "type": "shell",
+        "variant": "same shell and same card anatomy as the home",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "chalk-white h1 naming the paper, one line on the board-green",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "the same paper-white answer card, with the countdown and 交卷",
+            "capability": "mock-paper"
+          },
+          {
+            "type": "cards",
+            "variant": "four plain tiles: how the 20 items are allotted, four option",
+            "source": "mock"
+          },
+          {
+            "type": "steps",
+            "variant": "three rows in the order the visitor meets them",
+            "source": "answer"
+          },
+          {
+            "type": "cards",
+            "variant": "six short rules on the ground, no icons, the destructive one",
+            "source": "rules"
+          },
+          {
+            "type": "table",
+            "variant": "three columns and a caption, followed by the four result ite",
+            "source": "result",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "variant": "questions that open to answers, six of them, no section abov",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "one quiet underlined link back to the paper card (#mock-tool",
+            "label": "再考一套"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "h1 at page level, not a marketing hero; the plans begin imme",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "four plan cards side by side; a monthly/annual switch above",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "one comparison table under the cards, 对比项 rows, the paid col",
+            "source": "compare",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "prose",
+            "variant": "one short line about settlement and cancelling, under the ta",
+            "source": "trust"
+          },
+          {
+            "type": "faq",
+            "variant": "the billing and refund questions, collapsed, no price repeat"
+          },
+          {
+            "type": "actions",
+            "variant": "one quiet link back to the drill",
+            "label": "回到第一题"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "h1 naming the page, with the working message form and its st",
+            "emphasis": "lead"
+          },
+          {
+            "type": "actions",
+            "variant": "the page's own message form (data-shipsite-contact) sits her",
+            "label": "填写表单联系我们"
+          },
+          {
+            "type": "cards",
+            "variant": "two tiles: what to send about a wrong item",
+            "source": "wrong-answer"
+          },
+          {
+            "type": "cards",
+            "variant": "two tiles: what to send about a missing chapter or 考点",
+            "source": "missing-topic"
+          },
+          {
+            "type": "steps",
+            "variant": "four rows: which page, what you did, what you expected, and",
+            "source": "how-to-write"
+          },
+          {
+            "type": "prose",
+            "variant": "one short paragraph and one item, set quiet",
+            "source": "not-here"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "plain h1, no tool",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "two items at reading measure",
+            "source": "on-device"
+          },
+          {
+            "type": "cards",
+            "variant": "three items",
+            "source": "server-data"
+          },
+          {
+            "type": "steps",
+            "variant": "three rows with the deletion route linked",
+            "source": "retention"
+          },
+          {
+            "type": "cards",
+            "variant": "two items",
+            "source": "third-parties"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "plain h1",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "two items",
+            "source": "free-and-paid"
+          },
+          {
+            "type": "steps",
+            "variant": "four rows: refund window, wrong item, failed charge, price c",
+            "source": "billing"
+          },
+          {
+            "type": "prose",
+            "variant": "one paragraph at reading measure",
+            "source": "fair-use"
+          },
+          {
+            "type": "cards",
+            "variant": "two items plus the independence statement above them",
+            "source": "independence"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "plain h1",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "three items",
+            "source": "on-device"
+          },
+          {
+            "type": "cards",
+            "variant": "three items",
+            "source": "cookies"
+          },
+          {
+            "type": "steps",
+            "variant": "three rows",
+            "source": "manage"
+          },
+          {
+            "type": "prose",
+            "variant": "one paragraph linking the privacy and terms pages",
+            "source": "questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "plain h1 and the two links from the copy",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "three items, one per billing shape",
+            "source": "subscription"
+          },
+          {
+            "type": "table",
+            "variant": "one table of refund conditions, then the pack paragraph",
+            "source": "pack",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "steps",
+            "variant": "three numbered steps: order, reason, arrival",
+            "source": "how"
+          },
+          {
+            "type": "cards",
+            "variant": "three items on cancelling and what stays",
+            "source": "cancel"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "variant": "board-green header over a board-green hero band, then paper-",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "one row: square bubble mark and wordmark left, 首页·模拟考试·价格 gr"
+          },
+          {
+            "type": "hero",
+            "variant": "chalk-white h1 in the display face, one line, on the board-g",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "one paper-white answer card on the board-green field: item a",
+            "capability": "chapter-drill"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "three numbered steps at reading size, closing with one quiet",
+                    "source": "drill"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "the answer-sheet photograph at the column's width in the pap",
+                    "source": "drill"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "two tiles: the item, and the answer with its explanation on",
+            "source": "answer"
+          },
+          {
+            "type": "table",
+            "variant": "three columns under one caption; chapter names in the displa",
+            "source": "chapters",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "steps",
+            "variant": "three plain rows, no icons, headings at the small heading st",
+            "source": "how-it-works"
+          },
+          {
+            "type": "cards",
+            "variant": "four plain tiles on the ground, no borders, no icons",
+            "source": "limits"
+          },
+          {
+            "type": "faq",
+            "variant": "questions that open to answers, hairline-free, separated by",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "one quiet underlined link back to the card on this page (#dr",
+            "label": "再答一题"
+          },
+          {
+            "type": "footer",
+            "variant": "three link groups on the board-green ground with the indepen"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "chapter-drill",
-    "title": "按章刷题：选中即批改",
-    "jtbd": "给出一道四选一宏观经济学题，选中任一项后立即标出所选与正确项、判定对错并在原位展开该题的中文解析；一章答完后显示本章正确率、错题清单和薄弱考点，并把作答记录存在本机，刷新后仍在。",
-    "inputs": [
-      {
-        "id": "chapter",
-        "kind": "select",
-        "label": "选择章节（默认从第一章开始，每轮 5 道）",
-        "options": [
-          {
-            "value": "ch-gdp",
-            "label": "国内生产总值与国民收入核算"
-          },
-          {
-            "value": "ch-inflation",
-            "label": "失业与通货膨胀"
-          },
-          {
-            "value": "ch-adas",
-            "label": "总需求与总供给"
-          },
-          {
-            "value": "ch-money",
-            "label": "货币与货币政策"
-          },
-          {
-            "value": "ch-fiscal",
-            "label": "财政政策"
-          },
-          {
-            "value": "ch-growth",
-            "label": "经济增长与经济周期"
-          },
-          {
-            "value": "ch-open",
-            "label": "开放经济"
-          }
-        ]
-      }
-    ],
-    "output": {
-      "label": "原位批改与本章小结",
-      "description": "The item card itself is the output surface [data-tool-output]: the stem, four option buttons [data-option] each holding a letter bubble and its text, one verdict line, and an explanation panel opened"
-    },
-    "acceptance": [
-      {
-        "id": "mark-one",
-        "given": {
-          "chapter": "ch-money"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "[data-option]",
-            "nth": [
-              1
-            ]
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-option]",
-            "attr": "aria-pressed",
-            "equals": "true",
-            "nth": 1
-          },
-          {
-            "do": "assert-count",
-            "target": "[data-option][data-correct=true]",
-            "min": 1,
-            "max": 1
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "正确答案"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "解析"
-          }
-        ]
+    {
+      "id": "chapter-drill",
+      "title": "按章刷题：选中即批改",
+      "jtbd": "给出一道四选一宏观经济学题，选中任一项后立即标出所选与正确项、判定对错并在原位展开该题的中文解析；一章答完后显示本章正确率、错题清单和薄弱考点，并把作答记录存在本机，刷新后仍在。",
+      "inputs": [
+        {
+          "id": "chapter",
+          "kind": "select",
+          "label": "选择章节（默认从第一章开始，每轮 5 道）",
+          "options": [
+            {
+              "value": "ch-gdp",
+              "label": "国内生产总值与国民收入核算"
+            },
+            {
+              "value": "ch-inflation",
+              "label": "失业与通货膨胀"
+            },
+            {
+              "value": "ch-adas",
+              "label": "总需求与总供给"
+            },
+            {
+              "value": "ch-money",
+              "label": "货币与货币政策"
+            },
+            {
+              "value": "ch-fiscal",
+              "label": "财政政策"
+            },
+            {
+              "value": "ch-growth",
+              "label": "经济增长与经济周期"
+            },
+            {
+              "value": "ch-open",
+              "label": "开放经济"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "原位批改与本章小结",
+        "description": "The item card itself is the output surface [data-tool-output]: the stem, four option buttons [data-option] each holding a letter bubble and its text, one verdict line, and an explanation panel opened"
       },
-      {
-        "id": "chapter-summary",
-        "given": {
-          "chapter": "ch-money"
+      "acceptance": [
+        {
+          "id": "mark-one",
+          "given": {
+            "chapter": "ch-money"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "[data-option]",
+              "nth": [
+                1
+              ]
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-option]",
+              "attr": "aria-pressed",
+              "equals": "true",
+              "nth": 1
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-option][data-correct=true]",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "正确答案"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "解析"
+            }
+          ]
         },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "[data-option]",
-            "nth": [
-              0
-            ]
+        {
+          "id": "chapter-summary",
+          "given": {
+            "chapter": "ch-money"
           },
-          {
-            "do": "click",
-            "target": "下一题"
-          },
-          {
-            "do": "click",
-            "target": "[data-option]",
-            "nth": [
-              0
-            ]
-          },
-          {
-            "do": "click",
-            "target": "下一题"
-          },
-          {
-            "do": "click",
-            "target": "[data-option]",
-            "nth": [
-              0
-            ]
-          },
-          {
-            "do": "click",
-            "target": "下一题"
-          },
-          {
-            "do": "click",
-            "target": "[data-option]",
-            "nth": [
-              0
-            ]
-          },
-          {
-            "do": "click",
-            "target": "下一题"
-          },
-          {
-            "do": "click",
-            "target": "[data-option]",
-            "nth": [
-              0
-            ]
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "正确率"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "错题"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "薄弱考点"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "题目、作答与记录都留在这台设备的浏览器里（localStorage），不上传；刷新或重开页面后记录仍在，清空站点数据即消失。"
-  },
-  {
-    "id": "mock-paper",
-    "title": "20 题限时模拟卷",
-    "jtbd": "按考点比例从题库抽取 20 道题组成限时模拟卷，倒计时结束自动交卷，给出得分、各考点错题数和错题清单，并可把这份成绩单导出为文本文件。",
-    "inputs": [],
-    "output": {
-      "label": "限时卷与成绩单",
-      "description": "The same answer card [data-tool-output] with a countdown in its top-right corner once started, one 交卷 control available from the first item, and the result screen after submitting: 得分 out of 20, each"
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "[data-option]",
+              "nth": [
+                0
+              ]
+            },
+            {
+              "do": "click",
+              "target": "下一题"
+            },
+            {
+              "do": "click",
+              "target": "[data-option]",
+              "nth": [
+                0
+              ]
+            },
+            {
+              "do": "click",
+              "target": "下一题"
+            },
+            {
+              "do": "click",
+              "target": "[data-option]",
+              "nth": [
+                0
+              ]
+            },
+            {
+              "do": "click",
+              "target": "下一题"
+            },
+            {
+              "do": "click",
+              "target": "[data-option]",
+              "nth": [
+                0
+              ]
+            },
+            {
+              "do": "click",
+              "target": "下一题"
+            },
+            {
+              "do": "click",
+              "target": "[data-option]",
+              "nth": [
+                0
+              ]
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "正确率"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "错题"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "薄弱考点"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "题目、作答与记录都留在这台设备的浏览器里（localStorage），不上传；刷新或重开页面后记录仍在，清空站点数据即消失。"
     },
-    "acceptance": [
-      {
-        "id": "sit-and-export",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "click",
-            "target": "[data-option]",
-            "nth": [
-              0
-            ]
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "剩余"
-          },
-          {
-            "do": "click",
-            "target": "交卷"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "得分"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "错题"
-          },
-          {
-            "do": "download",
-            "target": "导出成绩单",
-            "type": "txt"
-          }
-        ]
-      }
+    {
+      "id": "mock-paper",
+      "title": "20 题限时模拟卷",
+      "jtbd": "按考点比例从题库抽取 20 道题组成限时模拟卷，倒计时结束自动交卷，给出得分、各考点错题数和错题清单，并可把这份成绩单导出为文本文件。",
+      "inputs": [],
+      "output": {
+        "label": "限时卷与成绩单",
+        "description": "The same answer card [data-tool-output] with a countdown in its top-right corner once started, one 交卷 control available from the first item, and the result screen after submitting: 得分 out of 20, each"
+      },
+      "acceptance": [
+        {
+          "id": "sit-and-export",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "click",
+              "target": "[data-option]",
+              "nth": [
+                0
+              ]
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "剩余"
+            },
+            {
+              "do": "click",
+              "target": "交卷"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "得分"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "错题"
+            },
+            {
+              "do": "download",
+              "target": "导出成绩单",
+              "type": "txt"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "卷子、计时与成绩都在浏览器里算，成绩只在交卷后存到本机，导出由浏览器生成本地文件，不经过服务器。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "给出一道四选一宏观经济学题，选中任一项后立即标出所选与正确项、判定对错并在原位展开该题的中文解析；一章答完后显示本章正确率、错题清单和薄弱考点，并把作答记录存在本机，刷新后仍在。",
+      "按考点比例从题库抽取 20 道题组成限时模拟卷，倒计时结束自动交卷，给出得分、各考点错题数和错题清单，并可把这份成绩单导出为文本文件。"
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "卷子、计时与成绩都在浏览器里算，成绩只在交卷后存到本机，导出由浏览器生成本地文件，不经过服务器。"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["给出一道四选一宏观经济学题，选中任一项后立即标出所选与正确项、判定对错并在原位展开该题的中文解析；一章答完后显示本章正确率、错题清单和薄弱考点，并把作答记录存在本机，刷新后仍在。","按考点比例从题库抽取 20 道题组成限时模拟卷，倒计时结束自动交卷，给出得分、各考点错题数和错题清单，并可把这份成绩单导出为文本文件。"],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "87ea51ed851c67374d68bb408cf2dd1fe405b188c95c33ff58279dcedd290ebd",
   "assetPlan": [
-  {
-    "path": "/images/mock-timed-paper.png",
-    "subject": "A candidate filling a multiple-choice answer sheet with a pencil, another candidate answering beside them",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/6684209/pexels-photo-6684209.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-person-taking-an-exam-6684209/",
-    "license": "pexels-license",
-    "attribution": "Andy Barbour via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "drill",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set as a wide figure at the reading column's width inside the paper-white surface with a 10px radius, cropped to 16:9 with the sheet low in the frame; the capti",
-    "shape": "16:9 landscape cut, top edge cropped at the table so the sheet and hands lead"
-  },
-  {
-    "path": "/images/entities/ch-gdp.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "ch-gdp",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/ch-inflation.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "ch-inflation",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/ch-adas.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "ch-adas",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/ch-money.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "ch-money",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/ch-fiscal.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "ch-fiscal",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/ch-growth.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "ch-growth",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/ch-open.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "ch-open",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/chapters.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "chapters",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/mock-papers.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "mock-papers",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/exports.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "exports",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/exam-items.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "exam-items",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/term.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "term",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/refund-membership-intro.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "refund-membership-intro",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/refund-membership-renewal.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "refund-membership-renewal",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/refund-membership-yearly.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "refund-membership-yearly",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/refund-pack.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "refund-pack",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/refund-free.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "refund-free",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/mock-timed-paper.png",
+      "subject": "A candidate filling a multiple-choice answer sheet with a pencil, another candidate answering beside them",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/6684209/pexels-photo-6684209.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-taking-an-exam-6684209/",
+      "license": "pexels-license",
+      "attribution": "Andy Barbour via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "drill",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as a wide figure at the reading column's width inside the paper-white surface with a 10px radius, cropped to 16:9 with the sheet low in the frame; the capti",
+      "shape": "16:9 landscape cut, top edge cropped at the table so the sheet and hands lead"
+    },
+    {
+      "path": "/images/entities/ch-gdp.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ch-gdp",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ch-inflation.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ch-inflation",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ch-adas.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ch-adas",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ch-money.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ch-money",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ch-fiscal.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ch-fiscal",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ch-growth.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ch-growth",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ch-open.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ch-open",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/chapters.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "chapters",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/mock-papers.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "mock-papers",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/exports.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "exports",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/exam-items.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "exam-items",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/term.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "term",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/refund-membership-intro.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "refund-membership-intro",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/refund-membership-renewal.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "refund-membership-renewal",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/refund-membership-yearly.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "refund-membership-yearly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/refund-pack.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "refund-pack",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/refund-free.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "refund-free",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{\n  --background:#F1F3EE;\n  --surface:#FFFFFF;\n  --surface-alt:#E7EBE4;\n  --text:#16211C;\n  --text-quiet:#46574F;\n  --accent:#0E5A46;\n  --accent-deep:#0A4636;\n  --accent-press:#083829;\n  --accent-soft:#DCE9E2;\n  --on-accent:#FFFFFF;\n  --secondary:#B0231F;\n  --mark-correct:#0E5A46;\n  --mark-correct-soft:#E1EFE7;\n  --mark-wrong:#B0231F;\n  --mark-wrong-soft:#FBE7E4;\n  --board:var(--accent);\n  --board-deep:var(--accent-deep);\n  --chalk:#F4F7F1;\n  --chalk-quiet:#CFE3DA;\n  --control-edge:#7B8B83;\n  --radius:14px;\n  --radius-tile:10px;\n  --ease:cubic-bezier(0.3,0,0.2,1);\n}\nhtml,body{background:var(--background);color:var(--text)}\nbody{font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;line-height:1.85;font-variant-numeric:tabular-nums}\nh1,h2,h3,.ss-brand,.ss-plan-price{font-family:'ZCOOL QingKe HuangYou','Noto Sans SC',sans-serif;font-weight:500;letter-spacing:0;line-height:1.25;text-wrap:balance}\np{text-wrap:pretty}\n.ss-header,.ss-hero,.ss-footer{background:var(--board);color:var(--chalk)}\n.ss-brand{color:var(--chalk);text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}\n.ss-nav a{color:var(--chalk-quiet);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;transition:color 160ms var(--ease)}\n.ss-nav a:hover{color:#FFFFFF;text-decoration:underline;text-underline-offset:4px}\n.ss-nav a[aria-current='page']{color:#FFFFFF;text-decoration:underline;text-underline-offset:4px}\n.ss-hero-head h1{color:var(--chalk)}\n.ss-hero-intro{color:var(--chalk-quiet)}\n.ss-hero-intro a{color:var(--chalk);text-decoration:underline;text-underline-offset:4px}\n.ss-tool{background:var(--surface);color:var(--text);border-radius:var(--radius)}\n.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius-tile);min-height:48px;padding:0 22px;font-weight:700;transition:background-color 150ms var(--ease),transform 150ms var(--ease),opacity 150ms var(--ease)}\n.ss-primary:hover{background:var(--accent-deep)}\n.ss-primary:active{background:var(--accent-press);transform:translateY(1px)}\n.ss-primary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}\n.ss-primary[aria-disabled='true']{opacity:.55;cursor:not-allowed}\n.ss-primary:disabled{opacity:.55;cursor:not-allowed}\n.ss-secondary{background:none;border:0;color:var(--chalk);text-decoration:underline;text-underline-offset:4px;min-height:44px}\n.ss-section .ss-secondary,.ss-tool .ss-secondary{color:var(--accent)}\n.ss-secondary:hover{color:#FFFFFF;text-decoration-thickness:2px}\n.ss-section .ss-secondary:hover,.ss-tool .ss-secondary:hover{color:var(--accent-press)}\n.ss-secondary:focus-visible{outline:3px solid var(--chalk);outline-offset:3px}\n.ss-section .ss-secondary:focus-visible,.ss-tool .ss-secondary:focus-visible{outline-color:var(--accent)}\n.opt{background:var(--surface);color:var(--text);border:2px solid var(--control-edge);border-radius:var(--radius-tile);transition:border-color 160ms var(--ease),background-color 160ms var(--ease)}\n.opt:hover{border-color:var(--accent);background:var(--accent-soft)}\n.opt:active{border-color:var(--accent-press);background:var(--accent-soft)}\n.opt:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.opt[aria-pressed='true']{border-color:var(--accent);background:var(--accent-soft)}\n.opt[data-correct='true']{border-color:var(--mark-correct);box-shadow:inset 0 0 0 2px var(--mark-correct)}\n.opt[aria-pressed='true'][data-correct='false']{border-color:var(--mark-wrong);background:var(--mark-wrong-soft)}\n.bubble{background:var(--surface-alt);color:var(--accent);border-radius:50%}\n.opt[aria-pressed='true'] .bubble{background:var(--accent);color:var(--on-accent)}\n.opt[data-correct='true'] .bubble{background:var(--accent);color:var(--on-accent)}\n.opt[aria-pressed='true'][data-correct='false'] .bubble{background:var(--mark-wrong);color:#FFFFFF}\n.q-explain{background:var(--accent-soft);border-radius:var(--radius-tile)}\n.q-verdict{color:var(--mark-correct)}\n.q-verdict[data-wrong='true']{color:var(--mark-wrong)}\n.ticks span{border:2px solid var(--control-edge);background:var(--surface);border-radius:50%}\n.ticks span[data-done='true']{background:var(--accent);border-color:var(--accent)}\n.side-stats,.ss-tool-more{border-top:2px solid var(--surface-alt)}\n.ss-field-control{border:2px solid var(--control-edge);border-radius:var(--radius-tile);background:var(--surface)}\n.ss-field-control:hover{border-color:var(--text-quiet)}\n.ss-field-control:focus-within{border-color:var(--accent);outline:3px solid var(--accent);outline-offset:2px}\n.ss-field-control select{appearance:none;border:0;background:none;color:var(--text)}\n.ss-field-label,.ss-lede,.side-label,.q-meta,.q-hint,.ss-media figcaption{color:var(--text-quiet)}\n.ss-card{background:var(--surface);border-radius:var(--radius-tile)}\n.ss-card--soft{background:var(--accent-soft)}\n.ss-media figure{background:var(--surface);border-radius:var(--radius-tile)}\n.ss-footer a{color:var(--chalk);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}\n.ss-footer a:hover{text-decoration:underline;text-underline-offset:4px}\n.ss-footer a:focus-visible{outline:3px solid var(--chalk);outline-offset:3px}\n.ss-footer-note{color:var(--chalk-quiet)}\n@keyframes mark-in{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}\n@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;transform:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "chapter-drill",
-    "mock-paper"
+    "executableCapabilityIds": [
+      "chapter-drill",
+      "mock-paper"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=ZCOOL+QingKe+HuangYou&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=ZCOOL+QingKe+HuangYou&display=swap"],
   "ogImage": "/images/mock-timed-paper.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "免费刷题",
-    "links": [
-      {
-        "label": "首页",
-        "href": "/"
-      },
-      {
-        "label": "模拟考试",
-        "href": "/mock/"
-      }
-    ]
-  },
-  {
-    "title": "会员与支持",
-    "links": [
-      {
-        "label": "价格",
-        "href": "/pricing/"
-      },
-      {
-        "label": "联系我们",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "条款",
-    "links": [
-      {
-        "label": "隐私说明",
-        "href": "/privacy/"
-      },
-      {
-        "label": "使用条款",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie 与本地存储说明",
-        "href": "/cookies/"
-      },
-      {
-        "label": "退款政策",
-        "href": "/refund/"
-      }
+    {
+      "title": "免费刷题",
+      "links": [
+        {
+          "label": "首页",
+          "href": "/"
+        },
+        {
+          "label": "模拟考试",
+          "href": "/mock/"
+        }
+      ]
+    },
+    {
+      "title": "会员与支持",
+      "links": [
+        {
+          "label": "价格",
+          "href": "/pricing/"
+        },
+        {
+          "label": "联系我们",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "条款",
+      "links": [
+        {
+          "label": "隐私说明",
+          "href": "/privacy/"
+        },
+        {
+          "label": "使用条款",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie 与本地存储说明",
+          "href": "/cookies/"
+        },
+        {
+          "label": "退款政策",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "宏观经济学题库由个人独立运营，与任何高校、考试机构、出版社或教材作者都没有隶属或授权关系；题目用于练习，不承诺覆盖任何一次考试的原题。",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
     ]
   }
-],
-  "footerNote": "宏观经济学题库由个人独立运营，与任何高校、考试机构、出版社或教材作者都没有隶属或授权关系；题目用于练习，不承诺覆盖任何一次考试的原题。"
 }

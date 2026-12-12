@@ -397,6 +397,77 @@ async function contact(request, env) {
   return json({ ok: true, stored: true, id });
 }
 
+// ---------- the site's event record (plan: owner-accounts.md, "Events") ----------
+// One row per visit or key action: id "evt_" + 16 hex, name, path, props, occurred_at.
+// The measurement kit posts here, and so does every track() the site calls itself.
+const EVENT_NAME = /^[a-z][a-z0-9_]{1,39}$/;
+const EVENT_KEY = /^[a-z][a-z0-9_]{0,39}$/;
+const EVENT_KEEP_DAYS = 90;
+const EVENTS_PER_WINDOW = 600;
+const EVENTS_WINDOW_MINUTES = 60;
+
+function eventProps(value) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return {};
+  const out = {};
+  for (const [key, entry] of Object.entries(value)) {
+    if (!EVENT_KEY.test(key)) continue;
+    if (typeof entry === "number" && Number.isFinite(entry)) out[key] = entry;
+    else if (typeof entry === "boolean") out[key] = entry;
+    else if (typeof entry === "string") out[key] = entry.slice(0, 160);
+    else continue;
+    if (Object.keys(out).length >= 24) break;
+  }
+  return out;
+}
+
+async function siteEvent(request, env) {
+  const body = await readJson(request);
+  if (!body || typeof body !== "object") return json({ error: "invalid_payload", stored: false }, 400);
+  const name = str(body.name, 40);
+  if (!EVENT_NAME.test(name)) return json({ error: "invalid_name", stored: false }, 400);
+  const path = str(body.path, 200) || "/";
+  const props = eventProps(body.props);
+  const given = str(body.sid, 40).toLowerCase();
+  const sid = /^[0-9a-f]{16}$/.test(given) ? given : null;
+  if (!env.DB) return json({ error: "storage_unavailable", stored: false }, 503);
+
+  // A visit sends many beacons; the cap only stops a runaway page, and a beacon over it
+  // still gets its 2xx so the visitor's page never shows an error for it.
+  const ip = request.headers.get("CF-Connecting-IP") || request.headers.get("X-Forwarded-For") || "unknown";
+  const ipHash = hex(await crypto.subtle.digest("SHA-256", enc.encode(ip))).slice(0, 32);
+  const bucket = `events:${sid || ipHash}`;
+  const windowStart = new Date(Date.now() - EVENTS_WINDOW_MINUTES * 60000).toISOString();
+  const id = `evt_${randomHex(8)}`;
+  let stored = false;
+  try {
+    const seen = await env.DB.prepare("SELECT window_start, count FROM rate_limits WHERE key = ?").bind(bucket).first();
+    const fresh = seen && seen.window_start >= windowStart;
+    const count = fresh ? Number(seen.count) || 0 : 0;
+    if (count < EVENTS_PER_WINDOW) {
+      await env.DB.prepare(
+        "INSERT INTO rate_limits (key, window_start, count) VALUES (?, ?, ?) ON CONFLICT(key) DO UPDATE SET window_start = excluded.window_start, count = excluded.count",
+      ).bind(bucket, fresh ? seen.window_start : nowIso(), count + 1).run();
+      await env.DB.prepare(
+        "INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)",
+      ).bind(id, name, path, JSON.stringify(props), nowIso(), sid).run();
+      stored = true;
+    }
+  } catch (error) {
+    console.error(`events-error: ${error?.stack || error?.message || error}`);
+  }
+  if (!stored) return json({ ok: true, stored: false }, 200);
+  // Keep the record to the window the plan promised: a prune now and then is enough.
+  if (Math.random() < 0.02) {
+    const cutoff = new Date(Date.now() - EVENT_KEEP_DAYS * 86400000).toISOString();
+    try {
+      await env.DB.prepare("DELETE FROM shipsite_events WHERE occurred_at < ?").bind(cutoff).run();
+    } catch {
+      /* the insert stands */
+    }
+  }
+  return json({ ok: true, stored: true, id }, 200);
+}
+
 // ---------- the router ----------
 export async function handleApi(request, env) {
   const url = new URL(request.url);
@@ -470,6 +541,9 @@ export async function handleApi(request, env) {
     if (path === "/api/pay/return" && method === "GET") return payReturn(request, env);
     if (path === "/api/pay/webhook" && method === "POST") return payWebhook(request, env);
     if (path === "/api/pay/portal" && method === "GET") return payPortal(request, env);
+
+    if (path === "/api/_site/events" && method === "POST") return siteEvent(request, env);
+    if (path === "/api/_site/events") return json({ error: "method_not_allowed" }, 405);
 
     if ((path === "/api/_site/contact" || path === "/api/contact") && method === "POST") return contact(request, env);
 

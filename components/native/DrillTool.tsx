@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CHAPTERS, QUESTIONS, ROUND_SIZE, type BankQuestion } from "@/lib/question-bank";
 import { fmt, type UiStrings } from "@/lib/ui-strings";
+import { track } from "@/lib/shipsite-events";
 
 const CHOICE_CHAPTERS = CHAPTERS.filter((chapter) => chapter.id !== "ch-mixed");
 const LETTERS = ["A", "B", "C", "D"] as const;
@@ -88,6 +89,19 @@ export function DrillTool({ strings }: { strings: UiStrings }) {
     const isRight = optionId === question.answer;
     setAnswers((prev) => [...prev, { id: question.id, correct: isRight }]);
     const isLast = index + 1 >= round.length;
+    // Reported at the moment each happens (never on load): a drill starts on its first answer,
+    // and completes once the round's last question is marked and the summary is on screen.
+    const entry = typeof window !== "undefined" && window.location.pathname !== "/" ? "topic_page" : "home";
+    if (index === 0) {
+      track("task_start", { topic_slug: chapterId, entry, item_count: round.length });
+    }
+    if (isLast) {
+      track("task_complete", {
+        topic_slug: chapterId,
+        item_count: round.length,
+        correct_count: answers.filter((item) => item.correct).length + (isRight ? 1 : 0),
+      });
+    }
     const current = records[chapterId] ?? { done: 0, wrong: 0, rounds: 0 };
     const next: Records = {
       ...records,
@@ -240,7 +254,14 @@ export function DrillTool({ strings }: { strings: UiStrings }) {
                 ))}
               </ul>
             ) : null}
-            <button type="button" className="ss-primary q-next" onClick={() => startChapter(chapterId, records)}>
+            <button
+              type="button"
+              className="ss-primary q-next"
+              onClick={() => {
+                track("redrill_start", { topic_slug: chapterId, from: "wrong_list" });
+                startChapter(chapterId, records);
+              }}
+            >
               {strings.again}
             </button>
           </div>
