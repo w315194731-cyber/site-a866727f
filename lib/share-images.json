@@ -1,1 +1,8 @@
-{}
+{
+  "/images/mock-timed-paper.png": {
+    "src": "/images/derived/share/mock-timed-paper.2afb95ee.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "2afb95ee211caca90085004c68ea8bb6223a4cdab3346e9d10cfab9148479930"
+  }
+}

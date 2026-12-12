@@ -1,3 +1,5 @@
+import { handleApi } from "./backend/api.mjs";
+
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -160,6 +162,18 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const url = new URL(request.url);
+    if (url.pathname === "/api" || url.pathname.startsWith("/api/")) {
+      const apiResponse = await handleApi(request, env);
+      if (apiResponse) {
+        const apiHeaders = new Headers(apiResponse.headers);
+        apiHeaders.set("X-Content-Type-Options", "nosniff");
+        apiHeaders.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+        apiHeaders.set("Referrer-Policy", referrerPolicyFor(request.url));
+        if (env.SHIPSITE_ENVIRONMENT !== "production") apiHeaders.set("X-Robots-Tag", "noindex, nofollow");
+        return new Response(apiResponse.body, { status: apiResponse.status, headers: apiHeaders });
+      }
+    }
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -172,6 +186,7 @@ export default {
     // without a declared type is served as plain text, so the block message
     // names an honest type and the 404 stays diagnosable as a 404.
     if (!headers.has("Content-Type")) headers.set("Content-Type", "text/plain; charset=utf-8");
+    if (env.SHIPSITE_ENVIRONMENT !== "production" && (headers.get("Content-Type") || "").toLowerCase().includes("text/html")) headers.set("X-Robots-Tag", "noindex, nofollow");
     const preview = env.SHIPSITE_ENVIRONMENT === "preview";
     headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");

@@ -1,1 +1,5 @@
-<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="宏观经济学题库"><path fill="#0E5A46" fill-rule="evenodd" d="M18 8h28a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H18A10 10 0 0 1 8 46V18A10 10 0 0 1 18 8Zm6 10.4a6 6 0 1 0 0 12 6 6 0 0 0 0-12Zm16 0a6 6 0 1 0 0 12 6 6 0 0 0 0-12Zm-16 16a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/><circle cx="40" cy="40.4" r="6" fill="#B0231F"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="宏观经济学题库">
+  <rect width="32" height="32" rx="8" fill="#1C5140"/>
+  <path d="M8 10h16M8 16h11M8 22h7" stroke="#F3F1E4" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="24" cy="21" r="4" fill="#F0B429"/>
+</svg>
